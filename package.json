@@ -1,5 +1,5 @@
 {
-    "name": "PrimePathTravel",
+    "name": "primepathtravel",
     "version": "1.0.0",
     "dependencies": {
         "@cap-js/hana": "^2",
@@ -25,6 +25,10 @@
     "private": true,
     "cds": {
         "requires": {
+            "TripPinService": {
+                "kind": "odata-v4",
+                "model": "srv/external/TripPinService"
+            },
             "[production]": {
                 "db": "hana",
                 "auth": "xsuaa"
@@ -38,6 +42,5 @@
                 }
             }
         }
-    },
-    "lcap": true
+    }
 }
